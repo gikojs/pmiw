@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minijuego · Sobreviviendo al UPD</title>
+
+  <!-- Framework: Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+  <div class="container">
+    <nav class="navbar navbar-expand-lg barra">
+      <a class="navbar-brand" href="index.html">Sobreviviendo al UPD</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navegacion"
+        aria-controls="navegacion" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navegacion">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="tematica.html">Temática</a></li>
+          <li class="nav-item"><a class="nav-link" href="jugar.html">Jugar</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="minijuego.html">Minijuego</a></li>
+          <li class="nav-item"><a class="nav-link" href="proceso.html">Proceso</a></li>
+          <li class="nav-item"><a class="nav-link" href="equipo.html">Equipo</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+
+  <main class="container">
+
+    <header>
+      <h1>¡Arreglate rápido!</h1>
+      <p>Martina se quedó dormida y casi no tiene tiempo. Ayudala a arreglarse antes de salir.</p>
+      <a class="boton" href="jugar.html">Jugar la novela</a>
+    </header>
+
+    <div class="arch">
+      <figure class="foto_arch">
+        <img src="img/prota.png" alt="Martina, la protagonista, en pijama">
+        <figcaption>Martina, la protagonista.</figcaption>
+      </figure>
+      <div class="texto_arch">
+        <p>Para llegar bien a la noche, Martina tiene que <strong>atrapar los elementos que caen</strong>: la plancha, el labial y el rubor.</p>
+        <ul>
+          <li>Conseguí <strong>10 puntos</strong> para ganar.</li>
+          <li>Movete con las flechas <kbd>←</kbd> <kbd>→</kbd>.</li>
+          <li>Si dejás caer uno cuando tenés 0 puntos, perdés.</li>
+          <li>Podés reintentar todas las veces que quieras.</li>
+        </ul>
+        <p>El minijuego aparece dentro de la novela cuando Martina decide arreglarse bien, y después la historia continúa.</p>
+      </div>
+    </div>
+
+    <div class="caja">
+      <h2>Lo que hay que atrapar</h2>
+      <div class="figuras">
+        <figure><img src="img/plancha.png" alt="Plancha de pelo"><figcaption>Plancha</figcaption></figure>
+        <figure><img src="img/labial.png" alt="Labial"><figcaption>Labial</figcaption></figure>
+        <figure><img src="img/rubor.png" alt="Rubor"><figcaption>Rubor</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="caja">
+      <h2>Los dos resultados</h2>
+      <div class="figuras">
+        <figure><img class="foto" src="img/ganar.jpg" alt="Pantalla de victoria: Martina lista para salir"><figcaption>Si ganás: pudo terminar de arreglarse</figcaption></figure>
+        <figure><img class="foto" src="img/perder.jpg" alt="Pantalla de derrota: maquillaje corrido"><figcaption>Si perdés: no llegó a terminar</figcaption></figure>
+      </div>
+    </div>
+
+  </main>
+
+  <div class="container">
+    <footer>
+      <p><strong>Estudiantes: </strong>Anahí Leonardo y Valentina Chavez</p>
+      <p><strong>Cátedra: </strong>Programación para medios interactivos orientada a las tecnologías web</p>
+      <p><strong>Comisión: </strong>3</p>
+      <p><strong>Año: </strong>2026</p>
+    </footer>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

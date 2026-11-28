@@ -1,0 +1,474 @@
+/* COLORES (basados en el juego)
+    #FDEEF4 crema rosado (fondo)
+    #F4A6C6 rosa claro
+    #C2336F rosa fuerte
+    #3A0A1E vino oscuro
+    #2B1220 marron oscuro (texto)
+
+    FUENTES
+    DM Sans: texto
+    Unbounded: titulos
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Unbounded:wght@600;800&display=swap');
+
+body {
+    background-color: #FDEEF4;
+    font-family: 'DM Sans', sans-serif;
+    color: #2B1220;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: 'Unbounded', sans-serif;
+    color: inherit;
+}
+
+a {
+    color: #C2336F;
+}
+
+/* barra de navegacion */
+
+.barra {
+    background-color: #3A0A1E;
+    border-radius: 10px;
+    margin-top: 10px;
+    padding: 10px 20px;
+}
+
+.barra .navbar-brand {
+    font-family: 'Unbounded', sans-serif;
+    font-weight: 800;
+    font-size: 1rem;
+    color: #FDEEF4;
+}
+
+.barra .nav-link {
+    color: #FDEEF4;
+    padding: 5px 12px;
+    margin: 2px 3px;
+    border-radius: 20px;
+    border: 3px solid transparent;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.barra .nav-link:hover {
+    border-color: #F4A6C6;
+}
+
+.barra .nav-link.active {
+    background-color: #C2336F;
+    color: #FDEEF4;
+}
+
+.navbar-toggler {
+    border-color: #F4A6C6;
+}
+
+.navbar-toggler-icon {
+    filter: invert(1);
+}
+
+/* encabezado de cada pagina */
+
+header {
+    background-color: #3A0A1E;
+    color: #FDEEF4;
+
+    align-content: center;
+    text-align: center;
+
+    border-radius: 10px;
+    margin-top: 20px;
+    padding: 40px 10%;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+header p {
+    margin: 0 auto 20px;
+    max-width: 700px;
+}
+
+/* botones */
+
+.boton {
+    color: #2B1220;
+
+    text-decoration: none;
+    display: inline-block;
+
+    padding: 5px 15px;
+    margin: 5px 0;
+    border-radius: 20px;
+    border: 3px solid #C2336F;
+    background-color: transparent;
+    font-weight: 700;
+
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.boton:hover {
+    background-color: #C2336F;
+    color: #FDEEF4;
+}
+
+header .boton {
+    color: #FDEEF4;
+    border-color: #F4A6C6;
+}
+
+header .boton:hover {
+    background-color: #F4A6C6;
+    color: #3A0A1E;
+}
+
+/* cajas */
+
+.caja {
+    border: 3px solid #3A0A1E;
+    border-radius: 20px;
+    padding: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.caja h2 {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+}
+
+.caja--rosa {
+    background-color: #F4A6C6;
+}
+
+.caja--fuerte {
+    background-color: #C2336F;
+    border-color: #C2336F;
+    color: #FDEEF4;
+}
+
+.caja--fuerte a {
+    color: #FDEEF4;
+}
+
+/* bloque con foto y texto */
+
+.arch {
+    background-color: #F4A6C6;
+
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 20px;
+    gap: 20px;
+    align-items: center;
+
+    display: flex;
+    box-sizing: border-box;
+
+    border-radius: 10px;
+}
+
+.foto_arch {
+    background-color: #FDEEF4;
+    width: 320px;
+    flex: 0 0 auto;
+    margin: 0;
+
+    outline-style: auto;
+    outline-width: 5px;
+    outline-color: #C2336F;
+
+    padding: 1%;
+    border-radius: 10px;
+}
+
+.foto_arch img {
+    width: 100%;
+    display: block;
+    border-radius: 6px;
+}
+
+.foto_arch figcaption {
+    font-size: 0.9rem;
+    padding-top: 5px;
+}
+
+.texto_arch {
+    flex: 1;
+    min-width: 0;
+}
+
+/* indice de la pagina de inicio */
+
+.indice {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+
+    height: 180px;
+    width: 100%;
+    margin-top: 15px;
+
+    border-radius: 20px;
+    border: 3px solid #3A0A1E;
+    box-sizing: border-box;
+
+    color: #2B1220;
+    text-decoration: none;
+
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.indice div {
+    padding: 15px 25px;
+}
+
+.indice h2 {
+    font-size: 1.6rem;
+    margin: 0 0 5px;
+}
+
+.indice p {
+    margin: 0;
+}
+
+.indice img {
+    width: 220px;
+    height: 100%;
+    flex: 0 0 auto;
+    object-fit: cover;
+    border-radius: 17px 0 0 17px;
+}
+
+.indice img.contener {
+    object-fit: contain;
+    background-color: #F4A6C6;
+}
+
+.indice:hover {
+    background-color: #3A0A1E;
+    color: #F4A6C6;
+}
+
+/* numeros */
+
+.numeros {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 15px;
+    padding: 0;
+    margin: 20px 0;
+    list-style: none;
+}
+
+.numeros li {
+    background-color: #F4A6C6;
+    border-radius: 20px;
+    text-align: center;
+    padding: 15px;
+}
+
+.numeros strong {
+    display: block;
+    font-family: 'Unbounded', sans-serif;
+    font-size: 2rem;
+    color: #3A0A1E;
+}
+
+/* desplegables */
+
+details {
+    background-color: #F4A6C6;
+    color: #2B1220;
+
+    padding: 15px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+details summary {
+    padding: 5px 10px;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+details p {
+    background-color: #FDEEF4;
+    color: #3A0A1E;
+
+    padding: 15px;
+    border-radius: 20px;
+    margin: 10px 0 0;
+}
+
+/* reproductor del juego */
+
+.reproductor {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background-color: #000;
+    border: 3px solid #3A0A1E;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.reproductor iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 800px;
+    height: 450px;
+    border: 0;
+    transform-origin: 0 0;
+}
+
+.reproductor button {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    border: 0;
+    padding: 0;
+    background-color: #000;
+    color: #FDEEF4;
+    cursor: pointer;
+}
+
+.reproductor button img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.55;
+}
+
+.reproductor button span {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    font-family: 'Unbounded', sans-serif;
+    font-size: 1.6rem;
+    font-weight: 800;
+}
+
+.reproductor button small {
+    display: block;
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 500;
+    font-size: 1rem;
+    margin-top: 8px;
+}
+
+kbd {
+    background-color: #3A0A1E;
+    color: #FDEEF4;
+    padding: 1px 8px;
+    border-radius: 6px;
+}
+
+/* figuras del minijuego */
+
+.figuras {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+}
+
+.figuras figure {
+    margin: 0;
+    background-color: #F4A6C6;
+    border: 3px solid #3A0A1E;
+    border-radius: 20px;
+    padding: 10px;
+    text-align: center;
+}
+
+.figuras img {
+    width: 100%;
+    height: 170px;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+.figuras img.foto {
+    object-fit: cover;
+    object-position: center top;
+}
+
+.figuras figcaption {
+    font-size: 0.9rem;
+    padding-top: 5px;
+}
+
+/* lista de tecnologias */
+
+.tecnologias {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.tecnologias li {
+    border: 3px solid #C2336F;
+    border-radius: 20px;
+    padding: 2px 15px;
+    font-weight: 700;
+}
+
+footer {
+    background-color: #3A0A1E;
+    color: #FDEEF4;
+
+    padding: 30px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    border-radius: 20px;
+}
+
+footer p {
+    margin-bottom: 5px;
+}
+
+@media (max-width: 767.98px) {
+    .arch {
+        flex-direction: column;
+    }
+
+    .foto_arch {
+        width: 100%;
+    }
+
+    .indice {
+        height: 140px;
+    }
+
+    .indice img {
+        width: 110px;
+    }
+
+    .indice h2 {
+        font-size: 1.2rem;
+    }
+
+    .indice p {
+        font-size: 0.9rem;
+    }
+
+    header h1 {
+        font-size: 1.6rem;
+    }
+}
